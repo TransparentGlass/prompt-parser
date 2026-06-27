@@ -1,0 +1,5 @@
+.env
+email_list.json
+credentials.json
+token.json
+*.txt
